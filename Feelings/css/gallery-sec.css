@@ -1,0 +1,60 @@
+/* ===== Section Wrapper ===== */
+#section2 {
+  padding: 50px 20px;
+  background: #0b0b0b; /* dark background for contrast */
+  position: relative;
+}
+
+/* ===== Section Title ===== */
+#section2 .section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #ff80ab;
+  margin-bottom: 40px;
+  font-family: 'Poppins', sans-serif;
+  text-shadow: 0 2px 12px rgba(255, 105, 180, 0.4);
+}
+
+/* ===== Gallery Container ===== */
+#section2 .gallery-item {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+  justify-items: center;
+  align-items: stretch;
+  padding: 0 10px;
+}
+
+/* ===== Each Image ===== */
+#section2 .gallery-item img {
+  width: 100%;
+  height: auto;
+  border: 2px solid #ff80ab;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover Effect */
+#section2 .gallery-item img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(255, 128, 171, 0.5);
+  filter: brightness(1.1);
+  border: 4px solid #ff80ab;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  #section2 .gallery-item {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  #section2 .gallery-item {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}

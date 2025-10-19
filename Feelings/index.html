@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unforgettable Feelings - A Story Left Untold</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Dancing+Script:wght@600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/hero-sec.css" />
+  <link rel="stylesheet" href="css/sub-nav-sec.css" />
+
+  <link rel="stylesheet" href="css/dairy-sec.css" />
+  <link rel="stylesheet" href="css/gallery-sec.css" />
+  <link rel="stylesheet" href="css/wishes-sec.css" />
+  <link rel="stylesheet" href="css/question-sec.css" />
+
+  <link rel="stylesheet" href="css/popup-sec.css" />
+
+
+</head>
+
+<body>
+  <!-- Popup -->
+  <div class="welcome-popup" id="popup">
+    <div class="popup-card">
+      <h2>WELCOME</h2>
+      <h3>To The Unspoken Love 💖</h3>
+      <p>This diary is written for someone special…<br>the one who never knew how deeply they were loved.</p>
+      <button onclick="closePopup()">💌 Read My Feelings</button>
+    </div>
+  </div>
+  <header>
+    <div class="logo">
+      <img src="images/logo.jpeg" alt="logo" />
+      <h1>Unforgettable Feelings <i class="fa-solid fa-heart"></i></h1>
+    </div>
+  </header>
+
+  <main>
+    <!-- 🌹 Hero Section (Same as Before) -->
+    <section class="hero-story">
+      <div class="hero-bg"></div>
+      <div class="hero-left">
+        <h1>Meri Mohabbat 💔</h1>
+        <p>Meri kahani shuru hui us ladki se… jo na mere pyaar ko samajh pa rahi thi, na main usko samajh pa raha tha.
+        </p>
+        <p>Har baat mein kuch adhura sa tha, har mulaqat mein kuch unsaid reh jaata tha…</p>
+        <p>Phir bhi dil dhadakne lagta, aankhon mein ek ajeeb si chamak aati, jaise har pal ek nayi umeed leke aata ho.
+        </p>
+        <p>Kabhi hans dete, kabhi khamosh ho jaate, aur ye raaz ki tarah humare beech ek chhupi duniya ban jaati thi…
+        </p>
+        <p>Har pal samajh na paana, har pal mehsoos karna… yehi thi meri mohabbat ki asli kahani.</p>
+        <a href="#diary1" class="btn">Read My Diary ❤️</a>
+      </div>
+
+      <div class="hero-right">
+        <div class="music-player">
+          <img
+            src="https://static.vecteezy.com/system/resources/thumbnails/026/495/333/small_2x/cute-funny-panda-wearing-headphones-listening-to-music-while-sitting-on-floor-indoors-animal-generative-ai-photo.jpg"
+            alt="Song Cover" class="song-cover" />
+          <p class="song-title">Favorite Song 🎶</p>
+          <p class="song-line">“E Sundri Nani”</p>
+
+          <div class="zig-zag-pulse" id="waveform">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+
+          <div class="time-display">
+            <span id="current-time">0:00</span>
+            <input type="range" id="progress" min="0" max="100" value="0" />
+            <span id="duration">0:00</span>
+          </div>
+
+          <div class="controls">
+            <button id="prev"><i class="fa-solid fa-backward"></i></button>
+            <button id="play"><i class="fa-solid fa-play"></i></button>
+            <button id="next"><i class="fa-solid fa-forward"></i></button>
+            <input type="range" id="volume" min="0" max="1" step="0.01" />
+          </div>
+          <audio id="song" src="song/e sundri nani.mpeg"></audio>
+        </div>
+      </div>
+    </section>
+
+    <!-- Toggle Buttons Section -->
+    <section class="toggle-section">
+      <div class="toggle-btns-wrap">
+        <button class="toggle-btn active" data-toggle="section1">
+          <i class="fa-solid fa-book-open"></i>
+          <span>Feelings</span>
+          <div class="btn-underline"></div>
+        </button>
+        <button class="toggle-btn" data-toggle="section2">
+          <i class="fa-regular fa-image"></i>
+          <span>Gallery</span>
+          <div class="btn-underline"></div>
+        </button>
+        <button class="toggle-btn" data-toggle="section3">
+          <i class="fa-solid fa-star"></i>
+          <span>Wishes</span>
+          <div class="btn-underline"></div>
+        </button>
+        <button class="toggle-btn" data-toggle="section4">
+          <i class="fa-solid fa-question"></i>
+          <span>Questions</span>
+          <div class="btn-underline"></div>
+        </button>
+      </div>
+    </section>
+
+    <div class="line"></div>
+
+    <!-- Feelings Section -->
+    <section id="section1" class="toggle-section-content">
+      <h2 class="section-title">Few lines 📝</h2>
+      <div class="diary-entry entry1">
+        <div class="entry-header"><span>🗓️ 10 Feb 2023</span><span>☁️ Friday</span></div>
+        <h2>When It All Started 💫</h2>
+        <div class="entry-content">
+          Aaj sab kuch itna ajeeb lag raha tha…
+          Lekin uska “Hi” sunte hi sab theek lagne laga.
+          Pata nahi kya tha us smile mein — ek sukoon, ek nasha, ek kahani.
+          Shayad wahi pal tha jab dil ne pehli baar kisi ko mehsoos kiya bina keh.
+        </div>
+        <button class="read-btn">Read More</button>
+      </div>
+
+      <div class="diary-entry entry2">
+        <div class="entry-header"><span>🗓️ 10 Feb 2023</span><span>☁️ Friday</span></div>
+        <h2>The Day I Fell For Her</h2>
+        <div class="entry-content">
+          Us din usne casual dress pehna tha, lekin meri nazar us par ruk gayi thi.
+          Na jaane kyun, par dil ne pehli baar kaha — “Yahi hai woh.”
+          Tab se har subah uska chehra yaad aata tha, bina wajah muskuraata tha.
+        </div>
+        <button class="read-btn">Read More</button>
+      </div>
+
+      <div class="diary-entry entry3">
+        <div class="entry-header"><span>🗓️ 14 Feb 2023</span><span>❤️ Tuesday</span></div>
+        <h2>That Confession</h2>
+        <div class="entry-content">
+          Main darr raha tha, haath kaanp rahe the…
+          Lekin dil ne kaha — keh do. “I like you.”
+          Bas itna bola, aur sab kuch badal gaya.
+        </div>
+        <button class="read-btn">Read More</button>
+      </div>
+
+      <div class="diary-entry entry4">
+        <div class="entry-header"><span>🗓️ 5 March 2023</span><span>🌸 Sunday</span></div>
+        <h2>Unforgettable Day</h2>
+        <div class="entry-content">
+          Hum dono ek chhoti si chai ki tapri par baithe the.
+          Barish ho rahi thi, aur wo hans rahi thi — jaise sab kuch ruk gaya ho.
+        </div>
+        <button class="read-btn">Read More</button>
+      </div>
+
+      <div class="diary-entry entry5">
+        <div class="entry-header"><span>🗓️ 20 March 2023</span><span>🌧️ Monday</span></div>
+        <h2>Distance</h2>
+        <div class="entry-content">
+          Kabhi kabhi message late aate the, kabhi call miss ho jaata tha…
+          Har “seen” pe dil toot jaata tha, par umeed fir bhi rehti thi.
+        </div>
+        <button class="read-btn">Read More</button>
+      </div>
+
+      <div class="diary-entry entry6">
+        <div class="entry-header"><span>🗓️ 5 April 2023</span><span>💔 Wednesday</span></div>
+        <h2>The Silence</h2>
+        <div class="entry-content">
+          Ek din usne bas kaha — “Mujhe space chahiye.”
+          Aur us din ke baad, meri duniya thodi khaali si lagne lagi.
+        </div>
+        <button class="read-btn">Read More</button>
+      </div>
+
+      <div class="diary-entry entry7">
+        <div class="entry-header"><span>🗓️ 20 April 2023</span><span>🌙 Thursday</span></div>
+        <h2>Still Here</h2>
+        <div class="entry-content">
+          Aaj bhi main likhta hoon, uske liye nahi, apne liye.
+          Shayad kabhi wo padhe… aur samjhe — ke uske jaane ke baad bhi, pyaar yahin tha.
+        </div>
+        <button class="read-btn">Read More</button>
+      </div>
+
+      <div class="pen">🖊️</div>
+    </section>
+
+    <!--Gallery Section -->
+    <section id="section2" class="toggle-section-content" style="display:none;">
+      <h2 class="section-title">Gallery 📸</h2>
+      <div class="gallery-item">
+        <img src="images/1.jpg" alt="Memory 1">
+        <img src="images/3.jpg" alt="Memory 3">
+        <img src="images/8.jpg" alt="Memory 8">
+        <img src="images/7.jpg" alt="Memory 2">
+        <img src="images/5.jpg" alt="Memory 5">
+        <img src="images/6.jpg" alt="Memory 6">
+        <img src="images/4.png" alt="Memory 4">
+        <img src="images/10.jpg" alt="Memory 10">
+      </div>
+    </section>
+
+    <!-- Wishes Section -->
+    <section id="section3" class="toggle-section-content" style="display:none;">
+      <h2>Wishes 🌟</h2>
+      <p>Yaha wo chhoti chhoti khwaishein likhi jaayengi jo maine tumhare liye rakhi hain…</p>
+      <ul>
+        <li>Har din tumhari muskaan dekhna.</li>
+        <li>Saath mein chai aur barish ka maza lena.</li>
+        <li>Wo pal yaad karna jo hamesha dil mein rahega.</li>
+        <li>Har ek chhoti baat mein tumhari yaad aana.</li>
+        <li>Ek saath lamhe guzarne ki khwaish.</li>
+      </ul>
+    </section>
+
+    <!-- Questions Section -->
+    <section id="section4" class="toggle-section-content" style="display:none;">
+      <h2 class="section-title">Questions ❓</h2>
+
+      <div class="question-list">
+        <div class="question-item">
+          <div class="question-text">Kya tumne kabhi meri feelings samjhi?</div>
+          <div class="answer-text">Wo jawab tumhare paas hai…</div>
+        </div>
+
+        <div class="question-item">
+          <div class="question-text">Kabhi humari yaadein yaad aati hain?</div>
+          <div class="answer-text">Wo pal hamesha dil mein hai…</div>
+        </div>
+
+        <div class="question-item">
+          <div class="question-text">Tumne kabhi mera dil toda?</div>
+          <div class="answer-text">Sirf waqt hi jaane…</div>
+        </div>
+
+        <div class="question-item">
+          <div class="question-text">Kya hum phir milenge?</div>
+          <div class="answer-text">Waqt ka faisla hamesha sahi hota hai…</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>© 2025 Dear Bhutni — Written with Heart 💖</footer>
+  <script>
+    // 🎶 Song Data Array (add jitne songs chaho)
+    const songs = [
+      {
+        title: "Favorite Song 🎶",
+        line: "E Sundri Nani",
+        src: "song/e sundri nani.mpeg",
+        cover: "https://static.vecteezy.com/system/resources/thumbnails/026/495/333/small_2x/cute-funny-panda-wearing-headphones-listening-to-music-while-sitting-on-floor-indoors-animal-generative-ai-photo.jpg"
+      },
+      {
+        title: "Romantic Beats 💞",
+        line: "Dil Ki Baat",
+        src: "song/dil_ki_baat.mp3",
+        cover: "https://cdn.pixabay.com/photo/2023/06/12/17/00/cute-panda-8059919_640.png"
+      },
+      {
+        title: "Memories 🌙",
+        line: "Lost in Love",
+        src: "song/lost_in_love.mp3",
+        cover: "https://cdn.pixabay.com/photo/2022/04/04/05/41/panda-7111891_640.png"
+      }
+    ];
+
+    // 🎧 Select elements
+    const song = document.getElementById('song');
+    const playBtn = document.getElementById('play');
+    const prevBtn = document.getElementById('prev');
+    const nextBtn = document.getElementById('next');
+    const volumeSlider = document.getElementById('volume');
+    const songCover = document.querySelector('.song-cover');
+    const songTitle = document.querySelector('.song-title');
+    const songLine = document.querySelector('.song-line');
+    const currentTimeEl = document.getElementById('current-time');
+    const durationEl = document.getElementById('duration');
+    const progress = document.getElementById('progress');
+    const waveform = document.getElementById('waveform');
+    const bars = waveform.querySelectorAll('span');
+
+    let songIndex = 0;
+
+    // 🌀 Load Current Song
+    function loadSong(index) {
+      const current = songs[index];
+      song.src = current.src;
+      songTitle.textContent = current.title;
+      songLine.textContent = `“${current.line}”`;
+      songCover.src = current.cover;
+      progress.value = 0;
+      currentTimeEl.textContent = "0:00";
+      durationEl.textContent = "0:00";
+    }
+
+    // Load first song by default
+    loadSong(songIndex);
+
+    // ▶️ Play/Pause
+    playBtn.addEventListener('click', () => {
+      if (song.paused) {
+        song.play();
+        playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+        songCover.classList.add('pulse');
+      } else {
+        song.pause();
+        playBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+        songCover.classList.remove('pulse');
+      }
+    });
+
+    // ⏭ Next Song
+    nextBtn.addEventListener('click', () => {
+      songIndex = (songIndex + 1) % songs.length;
+      loadSong(songIndex);
+      song.play();
+      playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+    });
+
+    // ⏮ Previous Song
+    prevBtn.addEventListener('click', () => {
+      songIndex = (songIndex - 1 + songs.length) % songs.length;
+      loadSong(songIndex);
+      song.play();
+      playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+    });
+
+    // 🔊 Volume Control
+    volumeSlider.addEventListener('input', () => {
+      song.volume = volumeSlider.value;
+    });
+
+    // ⏱ Duration Display
+    song.addEventListener('loadedmetadata', () => {
+      const dur = Math.floor(song.duration);
+      const min = Math.floor(dur / 60);
+      let sec = dur % 60;
+      if (sec < 10) sec = '0' + sec;
+      durationEl.textContent = `${min}:${sec}`;
+    });
+
+    // ⏱ Update Current Time + Progress
+    song.addEventListener('timeupdate', () => {
+      const curr = Math.floor(song.currentTime);
+      const min = Math.floor(curr / 60);
+      let sec = curr % 60;
+      if (sec < 10) sec = '0' + sec;
+      currentTimeEl.textContent = `${min}:${sec}`;
+      progress.value = (song.currentTime / song.duration) * 100;
+    });
+
+    // 🎚 Seek
+    progress.addEventListener('input', () => {
+      const seekTime = (progress.value / 100) * song.duration;
+      song.currentTime = seekTime;
+    });
+
+    // 📊 Waveform Animation
+    function animateWaveform() {
+      const currentTime = song.currentTime;
+      bars.forEach((bar, index) => {
+        const height = 10 + Math.abs(Math.sin(currentTime * 2 + index)) * 40;
+        bar.style.height = `${height}px`;
+      });
+      requestAnimationFrame(animateWaveform);
+    }
+
+    // Start waveform on play
+    song.addEventListener('play', animateWaveform);
+
+    // Reset waveform when paused
+    song.addEventListener('pause', () => {
+      bars.forEach(bar => (bar.style.height = '10px'));
+    });
+  </script>
+
+
+  <script>
+    // Toggle Sections Script
+    const toggleButtons = document.querySelectorAll('.toggle-btn');
+    const toggleSections = document.querySelectorAll('.toggle-section-content');
+
+    toggleButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Remove active class from all buttons
+        toggleButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        // Hide all sections
+        toggleSections.forEach(sec => sec.style.display = 'none');
+
+        // Show the section linked to clicked button
+        const target = btn.getAttribute('data-toggle');
+        document.getElementById(target).style.display = 'block';
+      });
+    });
+  </script>
+
+  <script>
+    // Read More / Less Toggle
+    const readButtons = document.querySelectorAll('.read-btn');
+
+    readButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const entry = btn.closest('.diary-entry');
+        entry.classList.toggle('expanded');
+        btn.textContent = entry.classList.contains('expanded') ? 'Read Less' : 'Read More';
+      });
+    });
+  </script>
+
+  <script>
+    // Show popup initially
+    window.addEventListener("load", () => {
+      const popup = document.getElementById("popup");
+      popup.classList.add("active");
+    });
+
+    // Close popup + show main content
+    function closePopup() {
+      const popup = document.getElementById("popup");
+      popup.classList.remove("active");
+      popup.style.opacity = "0";
+      setTimeout(() => {
+        popup.style.display = "none";
+        document.querySelectorAll("main, header, section, footer").forEach(el => el.style.display = "block");
+      }, 800);
+    }
+  </script>
+
+
+</body>
+
+</html>

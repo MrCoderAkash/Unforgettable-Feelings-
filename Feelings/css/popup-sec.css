@@ -1,0 +1,188 @@
+/* ================================
+   💖 WELCOME POPUP (Enhanced)
+=================================*/
+
+/* Popup Full Screen */
+.welcome-popup {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at bottom, rgba(0, 0, 0, 0.9), rgba(20, 0, 20, 0.95));
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease, visibility 0.8s ease;
+  overflow: hidden;
+}
+
+/* Active (Show) */
+.welcome-popup.active {
+  opacity: 1;
+  visibility: visible;
+  animation: fadeIn 1s ease forwards;
+}
+
+/* Subtle floating glowing hearts */
+.welcome-popup::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("https://cliply.co/wp-content/uploads/2020/01/402001120_PAPER_HEARTS_400px.gif") center/cover no-repeat;
+  opacity: 0.07;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Popup Card */
+.popup-card {
+  width: 340px;
+  height: 530px;
+  border-radius: 25px;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  box-shadow: 0 0 50px rgba(255, 128, 171, 0.3);
+  background: url("https://wallpapers.com/images/thumbnail/aesthetic-panda-eating-bamboo-2auupazs5xzs0so2.jpg") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 25px 20px;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 192, 203, 0.2);
+
+  /* Card animation */
+  transform: translateY(-40px) scale(0.95);
+  opacity: 0;
+  animation: slideUp 1s ease forwards;
+  animation-delay: 0.2s;
+}
+
+/* Gradient Glow Border Effect */
+.popup-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 25px;
+  background: linear-gradient(135deg, rgba(255, 105, 180, 0.15), rgba(255, 192, 203, 0.1));
+  z-index: 1;
+}
+
+/* Text layer */
+.popup-card * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Headings */
+.popup-card h2 {
+  font-size: 1.8rem;
+  color: #ffd6e7;
+  margin-top: 20px;
+  text-shadow: 0 0 12px rgba(255, 105, 180, 0.5);
+  font-family: "Baloo 2", cursive;
+  animation: fadeUpText 0.8s ease forwards;
+  opacity: 0;
+  animation-delay: 0.3s;
+}
+
+.popup-card h3 {
+  font-size: 1.2rem;
+  color: #ffb6c1;
+  margin: 10px 0 15px 0;
+  font-weight: 500;
+  letter-spacing: 1px;
+  animation: fadeUpText 0.8s ease forwards;
+  opacity: 0;
+  animation-delay: 0.4s;
+}
+
+/* Description */
+.popup-card p {
+  font-size: 1rem;
+  color: #ffe6f2;
+  line-height: 1.6;
+  margin-top: 210px;
+  font-family: "Poppins", sans-serif;
+  animation: fadeUpText 0.8s ease forwards;
+  opacity: 0;
+  animation-delay: 0.5s;
+}
+
+/* Button */
+.popup-card button {
+  margin-top: auto;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #ff80ab, #ff5f95);
+  border: none;
+  border-radius: 50px;
+  padding: 12px 30px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  font-family: "Poppins", sans-serif;
+  animation: fadeUpText 0.8s ease forwards;
+  opacity: 0;
+  animation-delay: 0.6s;
+  box-shadow: 0 5px 20px rgba(255, 105, 180, 0.3);
+}
+
+.popup-card button:hover {
+  background: linear-gradient(135deg, #ff5f95, #ff2f7a);
+  transform: scale(1.08);
+  box-shadow: 0 8px 25px rgba(255, 105, 180, 0.5);
+}
+
+/* Hide Main Content Initially */
+main,
+header,
+section,
+footer {
+  display: none;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  0% { transform: translateY(-40px) scale(0.95); opacity: 0; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+@keyframes fadeUpText {
+  0% { transform: translateY(15px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .popup-card {
+    width: 90%;
+    height: auto;
+    padding: 35px 25px 20px;
+  }
+
+  .popup-card h2 {
+    font-size: 1.6rem;
+  }
+
+  .popup-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .popup-card p {
+    margin-top: 180px;
+    font-size: 0.95rem;
+  }
+
+  .popup-card button {
+    padding: 10px 22px;
+    font-size: 0.9rem;
+  }
+}

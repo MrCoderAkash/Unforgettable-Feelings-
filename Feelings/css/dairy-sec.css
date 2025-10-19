@@ -1,0 +1,162 @@
+@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@500&display=swap");
+
+/* ===== Diary Heading ===== */
+/* ===== Diary Section Heading ===== */
+h2 {
+  text-align: center;
+  font-size: 2.4rem; /* thoda bada aur prominent */
+  color: #ff4d6d; /* vibrant pink for diary vibe */
+  margin: 40px 0 25px 0;
+  font-family: "Baloo 2", cursive;
+  text-shadow: 0 2px 8px rgba(255, 182, 193, 0.6); /* soft pink glow */
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect on heading (optional) */
+h2:hover {
+  transform: scale(1.05);
+  text-shadow: 0 4px 12px rgba(255, 128, 171, 0.8);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+}
+
+/* ===== Diary Entry Card ===== */
+.diary-entry {
+  background: rgba(255, 240, 245, 0.9); /* Soft pink-white vibe */
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(255, 105, 180, 0.2);
+  margin: 40px auto;
+  max-width: 720px;
+  padding: 30px 28px;
+  border-left: 6px solid #ff80ab;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease, transform 0.3s ease;
+  font-family: "Baloo 2", cursive;
+}
+
+.diary-entry:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3);
+}
+
+/* ===== Entry Header ===== */
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  color: #aa6f8f;
+}
+
+.entry-header span {
+  font-style: italic;
+}
+
+/* ===== Entry Title ===== */
+.diary-entry h2 {
+  margin-top: 0;
+  color: #c94f7c;
+  font-size: 1.7rem;
+  border-bottom: 2px dashed #ffb6c1;
+  padding-bottom: 6px;
+}
+
+/* ===== Entry Content ===== */
+.entry-content {
+  font-size: 1.1rem;
+  max-height: 120px;
+  overflow: hidden;
+  transition: max-height 0.6s ease;
+  white-space: pre-line;
+  color: #2d2d2d;
+}
+
+.diary-entry.expanded .entry-content {
+  max-height: 1000px;
+}
+
+/* ===== Read More Button ===== */
+.read-btn {
+  display: inline-block;
+  background: #ff80ab;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 16px;
+  margin-top: 12px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.read-btn:hover {
+  background: #ff5f95;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(255, 105, 180, 0.3);
+}
+
+/* ===== Floating Pen Icon ===== */
+.pen {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #ff80ab;
+  color: #fff;
+  padding: 16px;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  box-shadow: 0 6px 18px rgba(255, 105, 180, 0.3);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pen:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(255, 105, 180, 0.4);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .diary-entry {
+    padding: 25px 20px;
+    max-width: 90%;
+  }
+
+  .entry-content {
+    font-size: 1rem;
+  }
+
+  .read-btn {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .diary-entry h2 {
+    font-size: 1.5rem;
+  }
+
+  .entry-content {
+    font-size: 0.95rem;
+  }
+}

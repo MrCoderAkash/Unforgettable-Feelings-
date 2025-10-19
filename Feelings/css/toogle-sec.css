@@ -1,0 +1,68 @@
+.toggle-section {
+  width: 100%;
+  overflow-x: auto;
+  padding: 10px 0;
+  background: transparent;
+}
+
+.toggle-btns-wrap {
+  display: flex;
+  gap: 12px;
+  padding: 0 20px;
+  margin: 0 auto;
+  flex-wrap: nowrap;
+  justify-content: center;
+}
+
+.toggle-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 80px;
+  padding: 10px 12px;
+  color: #ff5f91;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  position: relative;
+  transition: 0.2s;
+}
+
+.toggle-btn i {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.toggle-btn span {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.toggle-btn:hover {
+  background-color: aliceblue;
+  border: 1px solid #ff5f91;
+  transform: translateY(-2px);
+}
+
+.toggle-btn.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 20%;
+  width: 60%;
+  height: 3px;
+  background-color: #ff5f91;
+  border-radius: 2px;
+}
+
+/* Section content styling */
+.toggle-section-content {
+  display: block;
+  padding: 15px 20px;
+  margin: 10px 0;
+  border-radius: 10px;
+  background-color: rgba(255,128,171,0.05);
+}

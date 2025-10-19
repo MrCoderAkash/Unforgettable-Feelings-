@@ -1,0 +1,214 @@
+/* 🌸 Hero Story Section */
+.hero-story {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 80px;
+  padding-bottom: 20px;
+  position: relative;
+  min-height: 100vh;
+  background: url("https://img.goodfon.com/original/1920x1278/4/7b/medved-panda-medvezhonok-cherno-beloe-foto-portret-mordashka.jpg")
+    center/cover no-repeat;
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Background Overlay */
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 1;
+}
+
+/* Left Side Text */
+.hero-left {
+  flex: 1 1 45%;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-left h1 {
+  font-family: "Dancing Script", cursive;
+  font-size: 3rem;
+  color: #ff80ab;
+  margin-bottom: 25px;
+  text-shadow: 0 0 12px rgba(255, 192, 203, 0.7);
+}
+
+.hero-left p {
+  font-size: 1.1rem;
+  margin-bottom: 18px;
+  line-height: 1.8;
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.6);
+}
+
+.hero-left .btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 32px;
+  background-color: #ff80ab;
+  color: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 5px 18px rgba(255, 105, 180, 0.4);
+  transition: all 0.3s ease;
+}
+
+.hero-left .btn:hover {
+  transform: scale(1.05);
+  background-color: #f06292;
+}
+
+/* Right Side Music Player */
+.hero-right {
+  flex: 1 1 45%;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.music-player {
+  box-shadow: 0 0 16px #ffb6c1;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(10px);
+  padding: 25px 20px;
+  border-radius: 20px;
+  width: 320px;
+  max-width: 95%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.song-cover {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 20px rgba(255, 105, 180, 0.4);
+}
+
+.song-title {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #ffb6c1;
+}
+
+.song-line {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Waveform / Pulse */
+.zig-zag-pulse {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 3px;
+  height: 40px;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.zig-zag-pulse span {
+  width: 3px;
+  background: #ff80ab;
+  display: inline-block;
+  height: 10px;
+  border-radius: 2px;
+  transition: height 0.1s;
+}
+
+/* Time Display */
+.time-display {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+#progress {
+  flex: 1;
+  margin: 0 10px;
+  accent-color: #ff80ab;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 5px;
+}
+
+.controls button {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.controls button:hover {
+  transform: scale(1.2);
+}
+
+#volume {
+  width: 100px;
+  accent-color: #ff80ab;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1100px) {
+  .hero-story {
+    flex-direction: column;
+    padding: 50px 30px;
+    min-height: auto;
+  }
+
+  .hero-left,
+  .hero-right {
+    flex: 1 1 100%;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .hero-right {
+    justify-content: center;
+  }
+
+  .music-player {
+    width: 280px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-left h1 {
+    font-size: 2rem;
+  }
+
+  .hero-left p {
+    font-size: 1rem;
+  }
+
+  .song-cover {
+    width: 120px;
+    height: 120px;
+  }
+
+  #volume {
+    width: 70px;
+  }
+}
